@@ -502,6 +502,8 @@ ul.clean li .tag{margin-left:4px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 @media(prefers-reduced-transparency:reduce){.lg,.lg>.lg-o{background:#1C1818}.lg>.lg-b,.lens>.lb{display:none}.lens>.lo{background:#4A4440}}
 /* печать: тёмные и красные плитки печатаются как на экране, иначе светлый текст на них пропадает */
+.credit{margin:0 0 14px;padding:34px 32px 36px;border-radius:28px;background:var(--cream);color:var(--ink);font:700 clamp(22px,3vw,40px)/1.14 var(--fd);letter-spacing:-.045em;text-wrap:balance}
+.credit em{color:var(--red);font-style:normal}
 @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}header,#list th{position:static!important}}
 </style>
 </head>
@@ -558,6 +560,7 @@ ul.clean li .tag{margin-left:4px}
       <a class="btn ghost" href="#tab=news" data-go="news">Смотреть закупки</a>
     </div>
   </div>
+  <p class="credit">Мысли <em>свои</em>, код написала нейросеть</p>
 </section>
 
 <section id="tab-teams" hidden>
